@@ -1580,7 +1580,7 @@ function Capture:Attach(object: Instance)
 	elseif object:IsA("RemoteFunction") then
 		-- the server decides whether it gets proxied, so the client just lists it
 		-- and doesnt flag anything, had two labels disagreeing with each other
-		if not RunService:IsServer() then
+		if RunService:IsClient() then
 			self:Register(object)
 		elseif CaptureConfig.ProxyRemoteFunctions then
 			self:AttachRemoteFunction(object)
