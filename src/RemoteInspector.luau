@@ -33,7 +33,7 @@ else
 	-- studio only draws the widget belonging to whichever data model is on
 	-- screen, and during a playtest thats the client. so the client half gets a
 	-- window of its own and edit forwards the servers events over to it
-	if RunService:IsClient() then
+	if not RunService:IsServer() then
 		const Interface = require(script.Interface)
 
 		Capture.Mirror = true
