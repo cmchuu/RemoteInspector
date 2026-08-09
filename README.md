@@ -4,7 +4,7 @@ I spent a **long time** debugging network traffic by printing inside every OnSer
 
 There are a couple tools that have similar use cases as this, most notably:
 [Packet Profiler](https://devforum.roblox.com/t/packet-profiler-easily-measure-all-of-your-remotes/1890924) by PysephDEV
-[RAT](https://devforum.roblox.com/t/rat-remote-events-analyzer-tool/3102898) by trmz_dev
+[RAT](https://devforum.roblox.com/t/rat-remote-events-analyzer-tool/3102898) by trmz_dev.
 
 If bandwidth usage is what you care about, PacketProfiler does a better job at this than I do. RAT is a simpler take on the same idea I had.
 
